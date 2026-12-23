@@ -6,22 +6,22 @@ class Firehose < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/treetopdevs/llm-firehose/releases/download/v0.8.0/firehose_0.8.0_darwin_arm64.tar.gz"
-      sha256 "948d0c00779acc67df2d3f43037e84d839ef334fa287618e616fb7ef9ec3fae0"
+      url "https://github.com/treetopdevs/llm-firehose/releases/download/v0.9.0/firehose_0.9.0_darwin_arm64.tar.gz"
+      sha256 "3259ad8ca18d2eeab3f37d67b2da85e1a352006df40fddef9273879cf2d2645d"
     end
     on_intel do
-      url "https://github.com/treetopdevs/llm-firehose/releases/download/v0.8.0/firehose_0.8.0_darwin_amd64.tar.gz"
-      sha256 "dd4f8822ada90456dc2ea7736930d7c2d4289c16f7d697f2ac2a2225f1e55505"
+      url "https://github.com/treetopdevs/llm-firehose/releases/download/v0.9.0/firehose_0.9.0_darwin_amd64.tar.gz"
+      sha256 "b7d86e551b482862bf464b7590591e8c80ad8eca023ae42958f8d83fdcc391a7"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/treetopdevs/llm-firehose/releases/download/v0.8.0/firehose_0.8.0_linux_arm64.tar.gz"
-      sha256 "4b31269976b32c2fd64d85fa2e8229cd4cf6f512a6d9ea3aa0630eede6cd9c54"
+      url "https://github.com/treetopdevs/llm-firehose/releases/download/v0.9.0/firehose_0.9.0_linux_arm64.tar.gz"
+      sha256 "b202d96e91441abc136582521331206c87fb1dc61c16c7e0d4d8481ed0094f5e"
     end
     on_intel do
-      url "https://github.com/treetopdevs/llm-firehose/releases/download/v0.8.0/firehose_0.8.0_linux_amd64.tar.gz"
-      sha256 "7aaf7feda90b52d042df3b30698a561f516bd5a4ffb15f3a085be2480beffbed"
+      url "https://github.com/treetopdevs/llm-firehose/releases/download/v0.9.0/firehose_0.9.0_linux_amd64.tar.gz"
+      sha256 "721b523b56d1aed1ae37f868993176955f80894564e3c7f6560814e7035b2874"
     end
   end
 
@@ -39,6 +39,10 @@ class Firehose < Formula
 
   def caveats
     <<~EOS
+      Balanced mode saves up to 240 characters of each new Codex chat message
+      in local history and exports. For digests only, run firehose privacy minimal
+      before starting the updated engine. Earlier history and exports remain.
+
       Run the capture daemon in the background (and at login):
         brew services start firehose
       Then wire up the agents you use, e.g.:
