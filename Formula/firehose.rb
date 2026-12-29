@@ -6,22 +6,22 @@ class Firehose < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/treetopdevs/llm-firehose/releases/download/v0.11.0/firehose_0.11.0_darwin_arm64.tar.gz"
-      sha256 "026df5df1b600bf8f5cb8a81689b8000840599b7a25b39c78c18597d6d1b05e7"
+      url "https://github.com/treetopdevs/llm-firehose/releases/download/v0.11.1/firehose_0.11.1_darwin_arm64.tar.gz"
+      sha256 "5cbca73e51e1ea1e127ff49ab08a6d5c539be199ecabd746cec20b8b8b76158c"
     end
     on_intel do
-      url "https://github.com/treetopdevs/llm-firehose/releases/download/v0.11.0/firehose_0.11.0_darwin_amd64.tar.gz"
-      sha256 "1586654605c55f54fc4a8645e92bcad595f487730df082802392538c1bfddfcd"
+      url "https://github.com/treetopdevs/llm-firehose/releases/download/v0.11.1/firehose_0.11.1_darwin_amd64.tar.gz"
+      sha256 "20ddd0157e2b73f047280b2e6e9092785baebd81f4fbec702e3a4d1e4148c78d"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/treetopdevs/llm-firehose/releases/download/v0.11.0/firehose_0.11.0_linux_arm64.tar.gz"
-      sha256 "b18d161ad8bcdbe1e7818d26ac94023584e7a8ae8fd7894ab3a5bda5ee616e50"
+      url "https://github.com/treetopdevs/llm-firehose/releases/download/v0.11.1/firehose_0.11.1_linux_arm64.tar.gz"
+      sha256 "9d0228801a4e1090eafef55d62dac0b4afd2c6d9838c43b65152f864a27ceb7b"
     end
     on_intel do
-      url "https://github.com/treetopdevs/llm-firehose/releases/download/v0.11.0/firehose_0.11.0_linux_amd64.tar.gz"
-      sha256 "4007d03ac833ac2769f6c2125795ad3038b93404417847e9836e648eeaddfe4d"
+      url "https://github.com/treetopdevs/llm-firehose/releases/download/v0.11.1/firehose_0.11.1_linux_amd64.tar.gz"
+      sha256 "ee2febdf5c29d9ea6e80a3849233599183ef5603f4e2e5035b19b6b80959a3ad"
     end
   end
 
